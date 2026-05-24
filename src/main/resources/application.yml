@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: test-java-dev
+
+server:
+  port: 8081
+  max-http-request-header-size: 64KB
+  error:
+    include-message: always
+    include-binding-errors: always
